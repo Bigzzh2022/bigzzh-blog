@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "Demo site",
 
 	// 站点 URL
-	site_url: "https://bigzzh-blog.pages.dev",
+	site_url: "https://bigzzh-blog.2896780219.workers.dev",
 
 	// 站点描述
 	description:
