@@ -105,21 +105,21 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		children: [
 			{
 				name: "GitHub",
-				url: "https://github.com/CuteLeaf/Firefly",
+				url: "https://github.com/Bigzzh2022",
 				external: true,
 				icon: "fa7-brands:github",
 			},
 			{
 				name: "Gitee",
-				url: "https://gitee.com/CuteLeaf/Firefly",
+				url: "https://gitee.com/zzh0312yyds",
 				external: true,
-				icon: "fa7-brands:gitee",
+				icon: "simple-icons:gitee",
 			},
 			{
-				name: "Firefly文档",
-				url: "https://docs-firefly.cuteleaf.cn",
+				name: "博客园",
+				url: "https://www.cnblogs.com/bigzzh",
 				external: true,
-				icon: "material-symbols:docs",
+				icon: "fa7-solid:blog",
 			},
 		],
 	});
